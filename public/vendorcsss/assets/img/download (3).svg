@@ -1,0 +1,19 @@
+<svg width="420" height="120" viewBox="0 0 420 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title>BShop — Cart Icon + Text</title>
+  
+  <!-- Shopping cart icon -->
+  <g transform="translate(10,20)">
+    <!-- cart body -->
+    <path d="M8 8 H80 L88 48 H24 Z" fill="skyblue" stroke="skyblue" stroke-width="2" rx="4"></path>
+    <!-- wheels -->
+    <circle cx="32" cy="64" r="8" fill="skyblue"></circle>
+    <circle cx="72" cy="64" r="8" fill="skyblue"></circle>
+    <!-- handle -->
+    <line x1="8" y1="8" x2="0" y2="0" stroke="skyblue" stroke-width="6" stroke-linecap="round"></line>
+  </g>
+  
+  <!-- Text -->
+  <text x="120" y="75" font-family="Inter, Poppins, system-ui, sans-serif" font-weight="800" font-size="56" letter-spacing="1">
+    <tspan fill="#d1d5db">B</tspan><tspan fill="#ffffff">Shop</tspan>
+  </text>
+</svg>

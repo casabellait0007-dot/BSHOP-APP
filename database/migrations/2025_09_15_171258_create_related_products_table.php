@@ -1,0 +1,29 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    public function up(): void
+    {
+        Schema::create('related_products', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('product_id')->constrained()->onDelete('cascade');
+            $table->foreignId('related_product_id')->constrained('products')->onDelete('cascade');
+            $table->timestamps();
+            
+            // Remove the category_id foreign key
+            // $table->foreignId('category_id')->constrained();
+            
+            // Add unique constraint to prevent duplicates
+            $table->unique(['product_id', 'related_product_id']);
+        });
+    }
+
+    public function down(): void
+    {
+        Schema::dropIfExists('related_products');
+    }
+};

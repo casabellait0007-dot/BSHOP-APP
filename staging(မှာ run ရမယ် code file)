@@ -1,0 +1,22 @@
+# 1. Dependencies install
+composer install --no-dev --optimize-autoloader
+
+# 2. Environment setup
+cp .env.staging .env
+php artisan key:generate
+
+# 3. Database setup
+php artisan migrate --force
+php artisan db:seed --force
+
+# 4. Storage link
+php artisan storage:link
+
+# 5. Cache clear
+php artisan config:cache
+php artisan route:cache
+php artisan view:cache
+
+# 6. Permissions set (if needed)
+chmod -R 755 storage
+chmod -R 755 bootstrap/cache
